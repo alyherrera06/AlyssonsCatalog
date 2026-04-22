@@ -1,0 +1,95 @@
+html, body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f5f5f5;
+}
+
+.main-header {
+    background-image: url("https://cdn.sanity.io/images/0vv8moc6/physpractice/32ba36ef86fa1e23ff11fd4c837c9e017ae91771-8000x4500.jpg");
+    background-size: cover;
+    background-position: center;
+    padding: 60px 20px;
+    text-align: center;
+    color: white;
+}
+
+/* title */
+.title {
+    margin: 0;
+    font-size: 2.5em;
+    font-family: Georgia, serif;
+}
+
+.main-header p {
+    margin-top: 10px;
+    font-size: 1em;
+}
+
+/* controls */
+.controls {
+    text-align: center;
+    margin: 20px;
+}
+
+#search {
+    padding: 8px;
+    width: 220px;
+    margin-bottom: 10px;
+}
+
+/* buttons */
+button {
+    background-color: #ff8c00;
+    border: none;
+    padding: 8px 12px;
+    color: white;
+    margin: 5px;
+    cursor: pointer;
+}
+
+/* container */
+#card-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.card {
+    width: 320px;
+    background-color: white;
+    margin: 15px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+}
+
+.card-content {
+    padding: 20px;
+}
+
+.card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-top-left-radius: 8px;
+    border-top-right-radius: 8px;
+}
+
+/* title inside card */
+.card-content h2 {
+    font-size: 18px;
+    margin: 0 0 10px 0;
+}
+
+/* description */
+.description {
+    font-size: 14px;
+    line-height: 1.5;
+    margin-top: 10px;
+}
+
+.sources {
+    font-size: 12px;
+    color: gray;
+    margin-top: 10px;
+}
